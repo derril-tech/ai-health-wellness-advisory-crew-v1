@@ -40,6 +40,9 @@ We orchestrate our intelligent workflows with the **CrewAI** framework.
 - ✅ **Config hygiene & observability:** CrewAI’s emphasis on configuration-as-code and run logging meshes with our need for auditing and safety tracking.
 - ⚖️ **Trade-offs:** LangChain excels at rapid prototyping chains and has a larger ecosystem; AutoGen shines for chat-style collaboration. We evaluated both, but CrewAI’s crew abstraction and deterministic-orchestrator alignment made it the best fit for long-lived coaching workflows.
 
+**🌐 See the Live Application at:**
+[https://ai-health-wellness-coach.vercel.app/](https://ai-health-wellness-coach.vercel.app/)
+
 ### 🧾 Comparison Matrix — CrewAI vs. Alternatives
 
 <table>
