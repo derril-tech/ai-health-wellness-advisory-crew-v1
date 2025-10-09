@@ -1,4 +1,9 @@
 # 🌱 AI Health & Wellness Advisory Crew
+***with CrewAI***
+
+
+**🌐 See the Live Application at:**
+[https://ai-health-wellness-coach.vercel.app/](https://ai-health-wellness-coach.vercel.app/)
 
 Welcome to the AI Health & Wellness Advisory Crew — a multi-agent coaching platform that blends human-informed heuristics with adaptive AI guidance. This repository houses the full stack powering an end-to-end personalized coaching journey featuring onboarding, nutrition, training, habits, mindset, safety gates, reporting, and device integrations.
 
