@@ -1,10 +1,6 @@
 # 🌱 AI Health & Wellness Advisory Crew
 ***with CrewAI***
 
-
-**🌐 See the Live Application at:**
-[https://ai-health-wellness-coach.vercel.app/](https://ai-health-wellness-coach.vercel.app/)
-
 Welcome to the AI Health & Wellness Advisory Crew — a multi-agent coaching platform that blends human-informed heuristics with adaptive AI guidance. This repository houses the full stack powering an end-to-end personalized coaching journey featuring onboarding, nutrition, training, habits, mindset, safety gates, reporting, and device integrations.
 
 ## ✨ What the App Does
@@ -154,21 +150,7 @@ We orchestrate our intelligent workflows with the **CrewAI** framework.
 - **Hydration fixes**: Eliminated React hydration errors with blocking theme script in `<head>`.
 - **Touch-optimized forms**: 16px minimum font size on inputs prevents iOS auto-zoom.
 
-## ⚙️ Configuration Notes
-
-Frontend (`apps/frontend`)
-- `NEXT_PUBLIC_API_URL`: Base URL for the Gateway (defaults to `http://localhost:3001/api/v1` if not provided).
-- `NEXT_PUBLIC_ORCH_URL`: Optional Orchestrator URL for select AI endpoints (falls back to API URL or `http://localhost:8080/api/v1`).
-- `NEXT_PUBLIC_DEBUG`: Enable detailed request logging in the browser console (default `true` for dev).
-- `NEXT_PUBLIC_DEV_TOKEN`: Optional; when set and no `auth_token` exists, the app seeds it in `localStorage` for quicker demos.
-
-LLM headers (sent automatically by the app)
-- `x-llm-provider`: `openai` or `anthropic`.
-- `x-openai-key` / `x-anthropic-key`: API key for the selected provider.
-- `x-llm-model`: Preferred model (e.g., `gpt-4.1-mini`, `claude-haiku-3`).
-
-Backend
-- Orchestrator accepts either OpenAI or Anthropic keys on program summarize and other endpoints and uses OpenAI SDK internally by default. It avoids generic fallbacks when a valid key is provided.
+---
 
 ## 🧪 Mobile QA Checklist (quick)
 
